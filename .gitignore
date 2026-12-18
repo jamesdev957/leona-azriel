@@ -1,0 +1,13 @@
+# Only the website goes to GitHub: index.html + public/ (photo, cover image, video).
+# Everything else (original photos, renders, working files, music sources) stays on this computer.
+
+# ignore everything at the top level...
+/*
+
+# ...except the website
+!/.gitignore
+!/index.html
+!/public/
+
+# never commit Mac system files
+.DS_Store
